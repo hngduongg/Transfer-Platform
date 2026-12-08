@@ -1,1 +1,3 @@
- 
+Codeberg: https://codeberg.org/hngduongg
+Gitea:
+https://gitea.com/hngduongg
